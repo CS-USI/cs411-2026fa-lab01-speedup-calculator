@@ -1,4 +1,4 @@
-//! Lab 1: The Speedup Calculator -- benchmark binary.
+//! Lab 1: The Speedup Calculator - benchmark binary.
 //!
 //! Run: cargo run --bin speedup [--limit N]
 

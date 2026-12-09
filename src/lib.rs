@@ -1,9 +1,9 @@
-//! Lab 1: The Speedup Calculator -- library code.
+//! Lab 1: The Speedup Calculator - library code.
 //!
 //! Complete the TODOs below.
 
 /// Given: sums all prime numbers below `limit` using trial division.
-/// Deliberately unoptimized (that's the point -- it's the CPU-bound
+/// Deliberately unoptimized (that's the point - it's the CPU-bound
 /// sequential baseline you're going to parallelize and benchmark).
 pub fn sequential_sum_of_primes(limit: u64) -> u64 {
     let mut sum: u64 = 0;
@@ -39,7 +39,7 @@ pub fn parallel_sum_of_primes(limit: u64, num_threads: usize) -> u64 {
     // chunk via is_prime), join all threads, and sum the partial
     // results. std::thread::scope is a clean way to do this without
     // needing Arc, since is_prime doesn't need any shared mutable
-    // state -- only `limit` and each chunk's bounds, which can be
+    // state - only `limit` and each chunk's bounds, which can be
     // captured by the closures directly.
     raise_not_implemented()
 }
@@ -57,7 +57,7 @@ fn raise_not_implemented() -> u64 {
 /// (setup, the final reduction step), and time the full sequential
 /// run at the real `limit`; the ratio of the former to the latter is
 /// your estimated `s`. This is a rough estimate, not an exact
-/// decomposition -- document your reasoning in Lab1_Theory.pdf.
+/// decomposition - document your reasoning in Lab1_Theory.pdf.
 pub fn measure_sequential_fraction(limit: u64) -> f64 {
     // TODO
     raise_not_implemented() as f64

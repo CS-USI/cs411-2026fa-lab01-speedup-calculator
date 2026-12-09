@@ -1,4 +1,4 @@
-//! Lab 1: The Speedup Calculator -- plot binary.
+//! Lab 1: The Speedup Calculator - plot binary.
 //!
 //! Run: cargo run --bin plot [--limit N]
 //! Produces speedup_plot.png: measured vs. Amdahl-predicted speedup,
